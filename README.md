@@ -8,11 +8,14 @@ import pplab
 
 print(pplab.list())
 print(pplab.funs())
+pplab.text("a_star.py")
 saved_path = pplab.download("a_star.py")
 ```
 
 `funs()` returns a mapping of the available public functions to short
 descriptions.
+
+`text(filename)` prints the bundled source code, preserving its indentation.
 
 `download(filename, directory=".")` copies a program bundled with the
 installed package into the destination directory and returns its path. It
