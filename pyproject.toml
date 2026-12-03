@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pplab"
+version = "0.1.0"
+description = "Python lab programs for machine learning and search algorithms"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy",
+    "scikit-learn",
+    "matplotlib",
+]
+
+[tool.setuptools]
+py-modules = [
+    "a_star",
+    "alpha_beta",
+    "hillClimb",
+    "kmeans",
+    "knn",
+    "logistic_regression",
+    "naive_bayes",
+    "pplab",
+    "tic_tac_toe",
+]
