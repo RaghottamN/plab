@@ -7,8 +7,12 @@ search algorithms.
 import pplab
 
 print(pplab.list())
+print(pplab.funs())
 saved_path = pplab.download("a_star.py")
 ```
+
+`funs()` returns a mapping of the available public functions to short
+descriptions.
 
 `download(filename, directory=".")` copies a program bundled with the
 installed package into the destination directory and returns its path. It

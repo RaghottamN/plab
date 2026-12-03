@@ -1,6 +1,6 @@
 from pathlib import Path
 import shutil
-from typing import List
+from typing import Dict, List
 
 
 _FILES = (
@@ -18,6 +18,14 @@ _FILES = (
 def list() -> List[str]:
     """Return the filenames of the available lab programs."""
     return [filename for filename in _FILES]
+
+
+def funs() -> Dict[str, str]:
+    """Return the available public functions and what each one does."""
+    return {
+        "list": "Return the filenames of the available lab programs.",
+        "download": "Copy a bundled lab program into a local directory.",
+    }
 
 
 def download(filename: str, directory: str = ".") -> Path:
